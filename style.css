@@ -18,6 +18,35 @@ h2 {
   color: #007bff;
 }
 
+.quiz-wrapper {
+  padding: 20px;
+  margin: 20px 0;
+  background: white;
+}
+
+.part-section {
+  padding: 15px;
+  margin: 10px 0;
+  background: white;
+  min-height: 200px;
+}
+
+.part-section#partB {
+  margin-top: 40px;
+}
+
+.part-label {
+  text-align: left;
+  margin: 0 0 20px 0;
+  font-size: 20px;
+  font-weight: bold;
+  color: #007bff;
+}
+
+.separator {
+  display: none;
+}
+
 .question {
   background: #f9f9f9;
   padding: 15px;
@@ -40,13 +69,16 @@ input[type="radio"] {
 button {
   background-color: #007bff;
   color: white;
-  border: none;
+  border: 1px solid #000;
   padding: 10px 15px;
   border-radius: 6px;
   cursor: pointer;
   margin-top: 15px;
   font-size: 16px;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 button:hover {
@@ -77,12 +109,11 @@ button:hover {
 
 .tracker {
   position: fixed;
-  top: 35%; /* slightly lower to leave room for toggle */
+  top: 20%;
   right: 40px;
-  transform: translateY(-50%);
   display: grid;
-  grid-template-columns: repeat(5, 45px);
-  grid-template-rows: repeat(2, 45px);
+  grid-template-columns: repeat(6, 45px);
+  grid-template-rows: repeat(5, 45px);
   gap: 10px;
   row-gap: 20px;
   column-gap: 20px;
@@ -193,15 +224,36 @@ body.dark-mode .box-number {
   color: #f1f1f1;
 }
 
+body.dark-mode .quiz-wrapper {
+  background-color: #2b2b3d;
+}
+
+body.dark-mode .part-section {
+  background-color: #35354d;
+}
+
+body.dark-mode .part-label {
+  color: #f1f1f1;
+}
+
+body.dark-mode .theme-toggle {
+  background: rgba(40, 40, 60, 0.9);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
 .theme-toggle {
   position: fixed;
-  top: 20%; 
-  right: 200px;
+  top: calc(20vh + 350px); /* Below the tracker (20vh for tracker top + ~350px for tracker height + spacing) */
+  right: 40px;
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 10px;
-  z-index: 1001; 
+  z-index: 1001;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 10px 15px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
 }
 
 .switch {

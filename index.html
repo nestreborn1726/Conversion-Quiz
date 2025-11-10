@@ -9,21 +9,27 @@
 <body>
 
   <div class="container">
-    <h2>QUIZ: TEMPERATURE AND HEAT</h2>
+    <h2>QUIZ: BERNOULLI'S PRINCIPLE & ARCHIMEDES' PRINCIPLE</h2>
 
- 
     <div id="progressTracker" class="tracker"></div>
-
-
-    <form id="quizForm"></form>
-
     
-    <button type="button" id="submitBtn">Submit Answers</button>
-
+    <div class="quiz-wrapper">
+      <div class="part-section" id="partA">
+        <h3 class="part-label">Part A: Bernoulli's Principle</h3>
+        <form id="quizFormA"></form>
+      </div>
+      
+      <div class="separator"></div>
+      
+      <div class="part-section" id="partB">
+        <h3 class="part-label">Part B: Archimedes' Principle </h3>
+        <form id="quizFormB"></form>
+        <button type="button" id="submitBtn">Submit Answer</button>
+      </div>
+    </div>
     
     <div class="result" id="result"></div>
 
-    
     <div class="theme-toggle">
       <label class="switch">
         <input type="checkbox" id="darkModeToggle">
